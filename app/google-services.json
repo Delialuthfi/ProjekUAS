@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113778205996",
+    "project_id": "growwithlove-721f4",
+    "storage_bucket": "growwithlove-721f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113778205996:android:ba7758e63fe7002edb7889",
+        "android_client_info": {
+          "package_name": "com.example.growwithlove"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxuLquKOM4z6h0HV-DE57jHJWnATTH6zM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GrowWIthLove"
+        tools:targetApi="31">
+
+        <!-- Semua activity lain -->
+        <activity android:name=".VideoActivity" />
+
+        <activity android:name=".MainActivity" />
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".ParentingTipsActivity" />
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".ChildGrowthActivity"/>
+        <activity android:name=".AddChildActivity"/>
+        <activity android:name=".ArtikelActivity" />
+        <activity android:name=".DetailArtikelActivity" />
+        <activity android:name=".KonsultasiActivity" />
+        <activity android:name=".AddDokterActivity" />
+        <activity android:name=".EditChildActivity" />
+        <activity android:name=".ChatActivity" />
+        <activity android:name=".AdminDashboardActivity" />
+        <activity android:name=".DokterDashboardActivity" />
+        <activity android:name=".AddArtikelActivity" />
+        <activity android:name=".AddVideoActivity" />
+        <activity android:name=".DaftarChatActivity" />
+        <activity android:name=".DetailArtikelActivity" />
+
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+
+</manifest>

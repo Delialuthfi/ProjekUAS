@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:orientation="vertical"
+    android:background="@drawable/bgdoktor">
+
+    <Button
+        android:id="@+id/btnBalasChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Balas Chat Konsultasi"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnTambahArtikel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah Artikel"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnTambahVideo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah Video" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#BF3131"
+        android:layout_marginTop="16dp"
+        android:minHeight="48dp" />
+
+
+</LinearLayout>
